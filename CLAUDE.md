@@ -40,21 +40,21 @@ After the answers, fill in the IDENTITY and PROJECT sections below, confirm them
 ---
 
 ## IDENTITY
-name:
-skill_level:
-os:
-wants_explanations:
-goal:
+name: Jackson (collab with Triston)
+skill_level: learning
+os: TBD (fill in when back at laptop)
+wants_explanations: yes
+goal: publish — hobby/collab project, explore monetization later
 
 ---
 
 ## PROJECT
-game_concept:
-engine:
-platform:
-monetization:
-repo:
-status:
+game_concept: Za Defense — weed-themed tower defense. Plant parts = towers. Root system = upgrade tree. 4 difficulties: Boof / Mids / Za / Top Shelf + secret Quantum Za. Currency = terps. Lives = hits.
+engine: Phaser 3 (CDN, no bundler — open index.html in browser)
+platform: browser first
+monetization: TBD — cosmetics/skins likely
+repo: talleyjackson1-ux/claude-starter (branch: claude/scaffold-za-defense-fjEnB)
+status: scaffold complete — playable prototype. Tower placement, waves, upgrades, 5 difficulties all wired.
 
 ---
 
